@@ -3,726 +3,480 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Briz Patel — Creative Developer</title>
-    <meta name="description" content="Briz Patel is a creative developer building modern, high-performance digital experiences, websites and applications.">
-    
+    <title>Briz Patel — Creative Technologist & Founder of Briz AiWeb Studio</title>
+    <meta name="description" content="Briz Patel (Briz AiWeb Studio) builds high-performance websites, full-stack SaaS apps, Meta WhatsApp Cloud API automations, AI agents, and commercial video content.">
+
     <!-- Open Graph -->
-    <meta property="og:title" content="Briz Patel — Creative Developer">
-    <meta property="og:description" content="Briz Patel is a creative developer building modern, high-performance digital experiences, websites and applications.">
+    <meta property="og:title" content="Briz Patel — Creative Technologist & Briz AiWeb Studio">
+    <meta property="og:description" content="Full-stack web development, WhatsApp & AI business automation, and high-converting digital media built for modern brands.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://brizpatel.online/">
-    
+    <meta property="og:image" content="https://brizpatel.online/assets/images/hero_bg.jpg">
+
     <link rel="canonical" href="https://brizpatel.online/">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="shortcut icon" href="favicon.ico">
     <link rel="apple-touch-icon" href="favicon.png">
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    
-    <style>
-        :root {
-            --bg-base: #000000;
-            --bg-surface: #0a0a0a;
-            --border-subtle: #1a1a1a;
-            --text-primary: #ffffff;
-            --text-secondary: #888888;
-            --accent: #e0e0e0;
-            --font-head: 'Outfit', sans-serif;
-            --font-body: 'Inter', sans-serif;
-        }
+    <link rel="stylesheet" href="assets/site.css">
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        @media (prefers-reduced-motion: no-preference) {
-            html { scroll-behavior: smooth; }
-        }
-
-        body {
-            background-color: var(--bg-base);
-            color: var(--text-primary);
-            font-family: var(--font-body);
-            line-height: 1.6;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
-        
-        /* Typography */
-        h1, h2, h3, h4, h5 { font-family: var(--font-head); letter-spacing: -0.04em; font-weight: 600; }
-        p { color: var(--text-secondary); }
-
-        /* Buttons */
-        .btn {
-            display: inline-flex; align-items: center; justify-content: center;
-            gap: 0.5rem; padding: 1rem 2rem; border-radius: 4px;
-            font-weight: 500; font-size: 0.95rem; text-decoration: none;
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s;
-            cursor: pointer; border: 1px solid transparent;
-        }
-        .btn-primary { background: var(--text-primary); color: var(--bg-base); }
-        .btn-primary:hover { background: var(--accent); transform: translateY(-2px); }
-        .btn-outline { background: transparent; color: var(--text-primary); border-color: #333; }
-        .btn-outline:hover { background: var(--bg-surface); border-color: #666; transform: translateY(-2px); }
-
-        /* Animations */
-        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
-        .reveal.active { opacity: 1; transform: translateY(0); }
-
-        /* Navigation */
-        nav {
-            position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
-            padding: 1.5rem 0; background: rgba(0,0,0,0.8); backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border-subtle); transition: transform 0.3s;
-        }
-        .nav-inner { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-size: 1.25rem; font-weight: 800; text-decoration: none; color: var(--text-primary); font-family: var(--font-head); }
-        .nav-links { display: flex; gap: 1.5rem; list-style: none; align-items: center; }
-        .nav-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.95rem; font-weight: 800; font-family: var(--font-head); text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s; white-space: nowrap; }
-        .nav-links a:hover { color: var(--text-primary); }
-        .nav-cta { padding: 0.6rem 1.2rem; background: var(--text-primary); color: var(--bg-base); border-radius: 4px; text-decoration: none; font-weight: 600; font-size: 0.85rem; transition: transform 0.3s; white-space: nowrap; }
-        .nav-cta:hover { transform: translateY(-2px); }
-
-        /* Hero */
-        .hero {
-            position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-            text-align: center; overflow: hidden;
-        }
-        .hero-bg-grid {
-            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-            background-size: 50px 50px; z-index: 1;
-        }
-        .cursor-glow {
-            position: absolute; width: 600px; height: 600px; border-radius: 50%;
-            background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 60%);
-            transform: translate(-50%, -50%); pointer-events: none; z-index: 2;
-        }
-        .hero-content { position: relative; z-index: 10; max-width: 900px; display: flex; flex-direction: column; align-items: center; }
-        .hero-tag { text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 2rem; display: block; }
-        .hero h1 { font-size: clamp(3.5rem, 8vw, 7rem); font-weight: 800; line-height: 1; margin-bottom: 1.5rem; letter-spacing: -0.05em; }
-        .hero p { font-size: clamp(1.1rem, 2vw, 1.5rem); margin-bottom: 3rem; max-width: 700px; color: var(--text-secondary); }
-        .hero-btns { display: flex; gap: 1rem; }
-
-        
-        /* Social Sidebar */
-        .social-sidebar { position: fixed; right: 2.5rem; left: auto; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 1.5rem; z-index: 100; }
-        .social-sidebar a { color: var(--text-secondary); font-size: 1.5rem; transition: color 0.3s, transform 0.3s; }
-        .social-sidebar a:hover { color: var(--text-primary); transform: translateX(-5px); }
-        .social-sidebar .whatsapp-icon { color: #25D366; }
-        @media (max-width: 900px) { .social-sidebar { 
-                display: flex; 
-                flex-direction: column;
-                position: fixed;
-                right: 1rem; left: auto;
-                bottom: 2rem;
-                width: auto;
-                background: transparent;
-                border: none;
-                backdrop-filter: none;
-                padding: 0;
-            }
-            footer { padding-bottom: 5rem; } }
-
-        /* Shared Section Styles */
-        section { padding: 10rem 0; border-top: 1px solid var(--border-subtle); }
-        .section-header { margin-bottom: 5rem; }
-        .section-header h2 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 600; }
-        
-        /* Projects */
-        .projects-grid { display: flex; flex-direction: column; gap: 6rem; }
-        .project-card { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
-        .project-card:nth-child(even) { direction: rtl; }
-        .project-card:nth-child(even) > * { direction: ltr; }
-        .project-content { padding: 2rem 0; }
-        .project-num { font-size: 1rem; color: var(--text-secondary); margin-bottom: 1rem; font-family: var(--font-head); }
-        .project-title { font-size: 2.5rem; margin-bottom: 1rem; }
-        .project-cat { text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; color: var(--text-secondary); margin-bottom: 1.5rem; display: block; }
-        .project-desc { font-size: 1.1rem; margin-bottom: 2rem; max-width: 450px; }
-        .project-tech { display: flex; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap; }
-        .project-tech span { font-size: 0.8rem; border: 1px solid var(--border-subtle); padding: 0.4rem 0.8rem; border-radius: 4px; color: var(--text-secondary); }
-        .project-visual { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 8px; aspect-ratio: 4/3; width: 100%; transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); display: flex; align-items: center; justify-content: center; color: var(--border-subtle); font-size: 4rem; }
-        .project-card:hover .project-visual { transform: scale(1.02); border-color: #333; }
-
-        /* Services */
-        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 2rem; }
-        .service-card { padding: 4rem 3rem; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 8px; transition: transform 0.3s, border-color 0.3s; }
-        .service-card:hover { transform: translateY(-5px); border-color: #444; }
-        .service-num { font-size: 1rem; color: var(--text-secondary); margin-bottom: 2rem; display: block; }
-        .service-card h3 { font-size: 2rem; margin-bottom: 1.5rem; }
-        
-        /* About */
-        .about-content { display: grid; grid-template-columns: 1fr 1.5fr; gap: 6rem; align-items: center; }
-        .about-visual { aspect-ratio: 3/4; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 8px; }
-        .about-text h3 { font-size: 2.5rem; margin-bottom: 2rem; line-height: 1.3; }
-        .about-text p { font-size: 1.2rem; margin-bottom: 1.5rem; }
-
-        /* Process */
-        .process-timeline { display: flex; justify-content: space-between; position: relative; padding: 4rem 0; }
-        .process-timeline::before { content: ''; position: absolute; top: 4rem; left: 0; width: 100%; height: 1px; background: var(--border-subtle); z-index: 0; }
-        .process-step { position: relative; z-index: 1; background: var(--bg-base); padding-right: 2rem; }
-        .process-num { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1rem; display: block; }
-        .process-step h4 { font-size: 1.5rem; margin-bottom: 0.5rem; }
-        
-        /* Tech Stack */
-        .tech-categories { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem; }
-        .tech-category h4 { color: var(--text-secondary); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 1rem; }
-        .tech-list { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
-        .tech-list li { font-size: 1.1rem; display: flex; align-items: center; gap: 0.75rem; transition: color 0.3s; cursor: default; }
-        .tech-list li:hover { color: var(--text-primary); }
-
-        /* Contact */
-        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; }
-        .contact-info h3 { font-size: 3rem; margin-bottom: 1.5rem; line-height: 1.2; }
-        .contact-info p { font-size: 1.2rem; margin-bottom: 3rem; max-width: 400px; }
-        .form-group { margin-bottom: 1.5rem; }
-        .form-row { display: flex; gap: 1.5rem; }
-        .form-row .form-group { flex: 1; }
-        .contact-form input, .contact-form select, .contact-form textarea { width: 100%; padding: 1.2rem; background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-primary); border-radius: 4px; font-family: var(--font-body); font-size: 1rem; transition: border-color 0.3s; }
-        .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: none; border-color: #555; }
-        .contact-form textarea { height: 150px; resize: vertical; }
-
-        /* Footer */
-        footer { padding: 4rem 0; border-top: 1px solid var(--border-subtle); text-align: center; }
-        .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem; }
-        .footer-logo { font-size: 1.2rem; font-weight: 700; font-family: var(--font-head); }
-        .footer-links { display: flex; gap: 2rem; }
-        .footer-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.9rem; transition: color 0.3s; }
-        .footer-links a:hover { color: var(--text-primary); }
-        .footer-social { display: flex; gap: 1.5rem; }
-        .footer-social a { color: var(--text-primary); font-size: 1.2rem; transition: opacity 0.3s; }
-        .footer-social a:hover { opacity: 0.7; }
-        .copyright { width: 100%; text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin-top: 2rem; }
-
-        /* Mobile */
-        @media (max-width: 1024px) {
-            .project-card, .about-content, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
-            .project-card:nth-child(even) { direction: ltr; }
-            .services-grid { grid-template-columns: 1fr; }
-        }
-        @media (max-width: 768px) {
-            .nav-links { 
-                display: flex;
-                flex-wrap: wrap;
-                width: 100%;
-                justify-content: center;
-                gap: 0.8rem;
-                padding-top: 1rem;
-            }
-            .nav-links a { font-size: 0.8rem; }
-            nav .nav-inner {
-                flex-direction: column;
-                justify-content: center;
-            }
-            .logo { font-size: 1.8rem !important; }
-            .logo img { height: 40px !important; }
-            .nav-cta { display: none; }
-            .hero { padding-top: 150px; padding-bottom: 2rem; }
-            .hero h1 { font-size: clamp(2.2rem, 7.5vw, 3.2rem); }
-            .hero-btns { flex-direction: column; width: 100%; }
-            .form-row { flex-direction: column; gap: 0; }
-            .process-timeline { flex-direction: column; gap: 2rem; padding: 0; margin-top: 3rem; }
-            .process-timeline::before { width: 1px; height: 100%; top: 0; left: 1rem; }
-            .process-step { padding-left: 3rem; padding-right: 0; background: transparent; }
-            .footer-inner { flex-direction: column; text-align: center; }
-            section { padding: 6rem 0; }
-        }
-    .contact-form { display: flex; flex-direction: column; gap: 1.5rem; background: rgba(10, 10, 10, 0.6); padding: 3rem; border-radius: 12px; border: 1px solid var(--border-subtle); box-shadow: 0 20px 40px rgba(0,0,0,0.8); backdrop-filter: blur(16px); }
-        .contact-form h4 { text-align: center; font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; letter-spacing: 2px; }
-        .form-group label { display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px; }
-        .contact-form input, .contact-form select, .contact-form textarea { border-radius: 8px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); }
-        .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { background: rgba(255,255,255,0.08); border-color: var(--text-primary); }
-    
-        /* Sidebar WhatsApp Animation */
-        .wa-sidebar-anim {
-            background-color: #25d366; color: #FFF; border-radius: 50%; width: 45px; height: 45px;
-            display: flex; align-items: center; justify-content: center; font-size: 1.5rem;
-            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); text-decoration: none;
-            animation: wa-bounce 2s infinite; margin-bottom: 1rem;
-        }
-        .wa-sidebar-anim:hover {
-            animation: none; transform: scale(1.1); transition: transform 0.2s ease;
-        }
-        .wa-bubble-sidebar {
-            position: absolute; right: 55px; top: 50%; transform: translateY(-50%) translateX(10px);
-            background: rgba(255,255,255,0.95); color: #000; padding: 0.6rem 1rem;
-            border-radius: 12px; font-size: 0.8rem; font-weight: 700; white-space: nowrap; opacity: 0;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3); pointer-events: none; animation: wa-popup-left 10s infinite;
-            font-family: inherit;
-        }
-        .wa-sidebar-anim:hover .wa-bubble-sidebar {
-            opacity: 1; transform: translateY(-50%) translateX(0); animation: none;
-        }
-        
-        @keyframes wa-bounce {
-            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
-            40% { transform: translateY(-12px); }
-            60% { transform: translateY(-6px); }
-        }
-        @keyframes wa-popup-left {
-            0%, 80% { opacity: 0; transform: translateY(-50%) translateX(10px); }
-            85%, 95% { opacity: 1; transform: translateY(-50%) translateX(0); }
-            100% { opacity: 0; transform: translateY(-50%) translateX(10px); }
-        }
-        @keyframes fadeInScale {
-            from { opacity: 0; transform: scale(0.9); }
-            to { opacity: 1; transform: scale(1); }
-        }
-        @media (max-width: 768px) {
-            .wa-bubble-sidebar { 
-                white-space: normal; width: 140px; text-align: right; right: 45px; 
-                padding: 0.4rem 0.8rem; font-size: 0.75rem; 
-            }
-            .wa-sidebar-anim { width: 35px; height: 35px; font-size: 1.2rem; }
-        }
-
-    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Briz Patel — Briz AiWeb Studio",
+      "url": "https://brizpatel.online/",
+      "logo": "https://brizpatel.online/assets/images/briz_logo.jpg",
+      "image": "https://brizpatel.online/assets/images/about_visual.jpg",
+      "description": "Full-stack web development, Meta WhatsApp Cloud API automation, AI agents, and commercial video production studio.",
+      "email": "contact@brizpatel.online",
+      "telephone": "+918799036132",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.instagram.com/brizaiwebstudio/",
+        "https://www.facebook.com/profile.php?id=61594731526115",
+        "https://github.com/kananibrijeshkumar-dev"
+      ]
+    }
+    </script>
 </head>
 <body>
 
     <!-- Navigation -->
-    <nav>
+    <nav class="site-nav">
         <div class="container nav-inner">
-            <a href="#home" class="logo" style="display: flex; align-items: center; gap: 15px; font-weight: 800; font-size: 2.2rem; text-decoration: none; color: #fff; letter-spacing: 2px; white-space: nowrap;"><img src="assets/images/briz_logo.jpg" alt="Briz Patel Logo" style="height: 50px; mix-blend-mode: screen; margin-top: -2px;">BRIZ PATEL</a>
+            <a href="index.html" class="logo">
+                <img src="assets/images/briz_logo.jpg" alt="Briz Patel Logo">
+                BRIZ PATEL
+            </a>
             <ul class="nav-links">
-                <li><a href="#work">Work</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#process">Process</a></li>
-                <li><a href="#tech">Tech</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="projects.html">Work</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="tech.html">Tech</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
-            <a href="#contact" class="nav-cta">Start a Project &rarr;</a>
+            <div class="nav-actions">
+                <a href="contact.html" class="nav-cta">Start a Project &rarr;</a>
+                <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
         </div>
     </nav>
 
-    
-    <!-- Social Sidebar -->
+    <!-- Floating Social Sidebar -->
     <div class="social-sidebar">
-        <a href="https://wa.me/918799036132" target="_blank" title="WhatsApp Me" class="wa-sidebar-anim" style="position: relative;">
+        <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp" class="wa-sidebar-anim">
             <div class="wa-bubble-sidebar">Expand your business! Talk with us 🚀</div>
             <i class="ph ph-whatsapp-logo"></i>
         </a>
-        <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="ph ph-instagram-logo"></i></a>
-        <a href="https://www.facebook.com/profile.php?id=61594731526115" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="ph ph-facebook-logo"></i></a>
-        <a href="#" target="_blank" title="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
-        <a href="#" target="_blank" title="GitHub"><i class="ph ph-github-logo"></i></a>
-        <a href="#" target="_blank" title="Twitter"><i class="ph ph-twitter-logo"></i></a>
+        <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer" title="Instagram — @brizaiwebstudio" class="social-icon-link"><i class="ph ph-instagram-logo"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61594731526115" target="_blank" rel="noopener noreferrer" title="Facebook — Briz AiWeb Studio" class="social-icon-link"><i class="ph ph-facebook-logo"></i></a>
+        <a href="https://github.com/kananibrijeshkumar-dev" target="_blank" rel="noopener noreferrer" title="GitHub" class="social-icon-link"><i class="ph ph-github-logo"></i></a>
+        <a href="mailto:contact@brizpatel.online" title="Email Briz Patel" class="social-icon-link"><i class="ph ph-envelope-simple"></i></a>
     </div>
 
     <main>
-
         <!-- Hero -->
-        <section id="home" class="hero" style="background-image: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.95)), url('assets/images/hero_bg.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <section id="home" class="hero" style="background-image: linear-gradient(rgba(8, 8, 8, 0.72), rgba(0, 0, 0, 0.96)), url('assets/images/hero_bg.jpg'); background-size: cover; background-position: center;">
             <div class="hero-bg-grid"></div>
-            <video autoplay loop muted playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; opacity: 0.4; pointer-events: none;">
+            <video autoplay loop muted playsinline style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; opacity: 0.38; pointer-events: none;">
                 <source src="background.mp4" type="video/mp4">
             </video>
-
             <div class="cursor-glow" id="cursor-glow"></div>
-            <div class="container hero-content reveal">
-                
-                <h1>Creative Technologist &<br>Digital Experience Builder</h1>
-                
 
-                <p>I build websites, automate businesses, and create digital content that helps brands grow.</p>
+            <div class="container hero-content reveal">
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    Briz AiWeb Studio &bull; Available for New Projects
+                </div>
+                <h1>Creative Technologist &amp;<br>Digital Experience Builder</h1>
+                <p>I engineer fast websites, custom SaaS &amp; CRM platforms, 24/7 WhatsApp AI automations, and high-retention video content that turn attention into revenue.</p>
                 <div class="hero-btns">
-                    <a href="#work" class="btn btn-primary">View My Work &rarr;</a>
-                    <a href="#contact" class="btn btn-outline">Start a Project &rarr;</a>
+                    <a href="projects.html" class="btn btn-primary">Explore Selected Work &rarr;</a>
+                    <a href="contact.html" class="btn btn-outline">Start a Project</a>
+                    <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><i class="ph ph-whatsapp-logo"></i> WhatsApp Direct</a>
+                </div>
+
+                <div class="stats-strip">
+                    <div class="stat-card">
+                        <h3>15+</h3>
+                        <p>Live Web &amp; CRM Systems Deployed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>24/7</h3>
+                        <p>AI &amp; Meta WhatsApp Cloud Workflows</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>99.9%</h3>
+                        <p>Global Edge Uptime on Vercel</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>360&deg;</h3>
+                        <p>Code + AI Automation + UGC Media</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Projects -->
+        <!-- Featured Selected Work -->
         <section id="work">
             <div class="container">
-                <div class="section-header reveal">
-                    <h2>Selected Work</h2>
+                <div class="section-header-row reveal">
+                    <div>
+                        <span class="eyebrow">Featured Case Studies</span>
+                        <h2>Selected Work</h2>
+                        <p>Production platforms engineered for industrial leaders, travel brands, healthcare clinics, and high-growth businesses.</p>
+                    </div>
+                    <a href="projects.html" class="btn btn-outline">View All 9 Projects &rarr;</a>
                 </div>
-                <div class="projects-grid">
-                    
-                    <div class="project-card reveal">
-                        <div class="project-content">
-                            <span class="project-num">01</span>
+
+                <div class="projects-showcase">
+                    <div class="project-row reveal">
+                        <div>
+                            <span class="project-num">01 / CASE STUDY</span>
+                            <span class="project-cat">E-Commerce &bull; Industrial Manufacturing</span>
                             <h3 class="project-title">Jay Ambe Food Machinery</h3>
-                            <span class="project-cat">E-Commerce / Industrial</span>
-                            <p class="project-desc">Full-scale industrial e-commerce platform featuring a live Razorpay payment gateway and dynamic product catalogs.</p>
+                            <p class="project-desc">Full-scale industrial e-commerce platform featuring dynamic machinery catalogs, technical spec sheets, lead routing, and live Razorpay checkout integration.</p>
                             <div class="project-tech">
-                                <span>React</span><span>Node.js</span><span>Razorpay</span>
+                                <span>React</span><span>Node.js</span><span>Razorpay</span><span>SEO Architecture</span>
                             </div>
-                            <a href="https://jayambefoodmachinery.com/" target="_blank" class="btn btn-outline">View Project &rarr;</a>
+                            <a href="https://jayambefoodmachinery.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Visit Live Platform &rarr;</a>
                         </div>
-                        <div class="project-visual" style="overflow:hidden; padding:0;"><img src="https://api.microlink.io/?url=https://jayambefoodmachinery.com/&screenshot=true&meta=false&embed=screenshot.url" alt="Jay Ambe Food Machinery" style="width:100%; height:100%; object-fit:cover;"></div>
-                    </div>
-
-                    <div class="project-card reveal">
-                        <div class="project-content">
-                            <span class="project-num">02</span>
-                            <h3 class="project-title">MNP Holidays</h3>
-                            <span class="project-cat">Travel & Booking</span>
-                            <p class="project-desc">Interactive travel booking and holiday package platform designed for high conversion and seamless user experience.</p>
-                            <div class="project-tech">
-                                <span>Next.js</span><span>Tailwind CSS</span><span>Vercel</span>
-                            </div>
-                            <a href="https://mnp-holydays.vercel.app/" target="_blank" class="btn btn-outline">View Project &rarr;</a>
-                        </div>
-                        <div class="project-visual" style="overflow:hidden; padding:0;"><img src="https://api.microlink.io/?url=https://mnp-holydays.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" alt="MNP Holidays" style="width:100%; height:100%; object-fit:cover;"></div>
-                    </div>
-
-                    <div class="project-card reveal">
-                        <div class="project-content">
-                            <span class="project-num">03</span>
-                            <h3 class="project-title">DM Valve</h3>
-                            <span class="project-cat">Corporate / B2B</span>
-                            <p class="project-desc">Professional corporate web presence for an industrial valve manufacturer featuring high-performance animations and B2B workflows.</p>
-                            <div class="project-tech">
-                                <span>HTML5</span><span>CSS3</span><span>Framer Motion</span>
-                            </div>
-                            <a href="https://valve-demo.vercel.app/" target="_blank" class="btn btn-outline">View Project &rarr;</a>
-                        </div>
-                        <div class="project-visual" style="overflow:hidden; padding:0;"><img src="https://api.microlink.io/?url=https://valve-demo.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" alt="DM Valve" style="width:100%; height:100%; object-fit:cover;"></div>
-                    </div>
-
-                    <div class="project-card reveal">
-                        <div class="project-content">
-                            <span class="project-num">04</span>
-                            <h3 class="project-title">Shringar Bridal Studio</h3>
-                            <span class="project-cat">Portfolio / Fashion</span>
-                            <p class="project-desc">Elegant and visually stunning portfolio website for a premium bridal studio, optimized for image performance and bookings.</p>
-                            <div class="project-tech">
-                                <span>JavaScript</span><span>CSS Variables</span>
-                            </div>
-                            <a href="https://shringar-bridal-studio.vercel.app/" target="_blank" class="btn btn-outline">View Project &rarr;</a>
-                        </div>
-                        <div class="project-visual" style="overflow:hidden; padding:0;"><img src="https://api.microlink.io/?url=https://shringar-bridal-studio.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" alt="Shringar Bridal Studio" style="width:100%; height:100%; object-fit:cover;"></div>
-                    </div>
-
-                    <div class="project-card reveal">
-                        <div class="project-content">
-                            <span class="project-num">05</span>
-                            <h3 class="project-title">Video Production</h3>
-                            <span class="project-cat">Media / Production</span>
-                            <p class="project-desc">High-energy promotional video editing and cinematic reels optimized for social media engagement and brand storytelling.</p>
-                            <div class="project-tech">
-                                <span>Premiere Pro</span><span>After Effects</span><span>Color Grading</span>
-                            </div>
-                            <a href="#contact" class="btn btn-outline">Inquire for Video Work &rarr;</a>
-                        </div>
-                        <div class="project-visual" style="overflow:hidden; padding:0;">
-                            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=800&auto=format&fit=crop" alt="Video Production" style="width:100%; height:100%; object-fit:cover;">
+                        <div class="project-visual">
+                            <img src="https://api.microlink.io/?url=https://jayambefoodmachinery.com/&screenshot=true&meta=false&embed=screenshot.url" alt="Jay Ambe Food Machinery" loading="lazy">
                         </div>
                     </div>
 
+                    <div class="project-row reveal">
+                        <div>
+                            <span class="project-num">02 / CASE STUDY</span>
+                            <span class="project-cat">Travel Tech &bull; Booking &amp; CRM</span>
+                            <h3 class="project-title">MNP Holidays &amp; Travel CRM</h3>
+                            <p class="project-desc">High-converting international &amp; domestic tour booking experience paired with a custom travel CRM (`crm.mnpholidays.com`) and SEO schema engine.</p>
+                            <div class="project-tech">
+                                <span>Next.js</span><span>Tailwind CSS</span><span>Custom CRM</span><span>Vercel Edge</span>
+                            </div>
+                            <a href="https://mnp-holydays.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Visit Live Platform &rarr;</a>
+                        </div>
+                        <div class="project-visual">
+                            <img src="https://api.microlink.io/?url=https://mnp-holydays.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" alt="MNP Holidays" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="project-row reveal">
+                        <div>
+                            <span class="project-num">03 / CASE STUDY</span>
+                            <span class="project-cat">Media &bull; Entertainment</span>
+                            <h3 class="project-title">World Sky Entertainment</h3>
+                            <p class="project-desc">Cinematic web presence for an entertainment and event production brand built with bold visual hierarchy, instant page loads, and direct inquiry flows.</p>
+                            <div class="project-tech">
+                                <span>Next.js</span><span>Motion UI</span><span>Responsive Design</span><span>Vercel</span>
+                            </div>
+                            <a href="https://world-sky-entertainment.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Visit Live Platform &rarr;</a>
+                        </div>
+                        <div class="project-visual">
+                            <img src="https://api.microlink.io/?url=https://world-sky-entertainment.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" alt="World Sky Entertainment" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="project-row reveal">
+                        <div>
+                            <span class="project-num">04 / CASE STUDY</span>
+                            <span class="project-cat">Healthcare &bull; Patient Bookings</span>
+                            <h3 class="project-title">Elite Dental Care</h3>
+                            <p class="project-desc">Trust-focused healthcare clinic website engineered to convert local search visitors into booked dental consultations across mobile and desktop.</p>
+                            <div class="project-tech">
+                                <span>Modern UI/UX</span><span>Appointment Flow</span><span>Local SEO</span><span>WhatsApp Connect</span>
+                            </div>
+                            <a href="https://elite-dental-website.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Visit Live Platform &rarr;</a>
+                        </div>
+                        <div class="project-visual">
+                            <img src="https://api.microlink.io/?url=https://elite-dental-website.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" alt="Elite Dental Care" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 4.5rem;" class="reveal">
+                    <a href="projects.html" class="btn btn-primary">See Complete Portfolio (N-Mark India, DM Valve, Shringar &amp; AI CRM) &rarr;</a>
                 </div>
             </div>
         </section>
 
-        <!-- Services -->
-        <section id="services" style="background-image: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.95)), url('assets/images/services_bg.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <!-- Services Overview -->
+        <section id="services" style="background-image: linear-gradient(rgba(10, 10, 10, 0.8), rgba(0, 0, 0, 0.96)), url('assets/images/services_bg.jpg'); background-size: cover; background-position: center;">
             <div class="container">
-                <div class="section-header reveal">
-                    <h2>Services & Expertise</h2>
+                <div class="section-header-row reveal">
+                    <div>
+                        <span class="eyebrow">Capabilities</span>
+                        <h2>Services &amp; Expertise</h2>
+                        <p>Everything your brand needs to launch faster, capture more leads automatically, and stand out online.</p>
+                    </div>
+                    <a href="services.html" class="btn btn-outline">Full Services &amp; Deliverables &rarr;</a>
                 </div>
+
                 <div class="services-grid">
                     <div class="service-card reveal">
-                        <span class="service-num">01</span>
-                        <h3>Web Development</h3>
-                        <p>Websites, web applications and e-commerce experiences built for modern businesses.</p>
+                        <div class="service-icon-row">
+                            <div class="service-icon"><i class="ph ph-code"></i></div>
+                            <span class="service-num">01</span>
+                        </div>
+                        <h3>Web &amp; SaaS Development</h3>
+                        <p>Bespoke websites, e-commerce stores, and full-stack dashboards engineered for sub-second speed and conversion.</p>
+                        <ul class="deliverables-list">
+                            <li><i class="ph ph-check-circle"></i> Next.js / React &amp; Responsive UI</li>
+                            <li><i class="ph ph-check-circle"></i> Razorpay / Payment Integrations</li>
+                            <li><i class="ph ph-check-circle"></i> Technical SEO &amp; Edge Hosting</li>
+                        </ul>
                     </div>
+
                     <div class="service-card reveal">
-                        <span class="service-num">02</span>
-                        <h3>WhatsApp Automation</h3>
-                        <p>Automated customer conversations, lead capture, follow-ups and business workflows.</p>
+                        <div class="service-icon-row">
+                            <div class="service-icon"><i class="ph ph-whatsapp-logo"></i></div>
+                            <span class="service-num">02</span>
+                        </div>
+                        <h3>WhatsApp Cloud Automation</h3>
+                        <p>Official Meta WhatsApp Cloud API chatbots, instant lead qualification, automated broadcasts, and CRM pipelines.</p>
+                        <ul class="deliverables-list">
+                            <li><i class="ph ph-check-circle"></i> 24/7 AI Sales &amp; Support Replies</li>
+                            <li><i class="ph ph-check-circle"></i> Meta Template Broadcast Systems</li>
+                            <li><i class="ph ph-check-circle"></i> Instant Lead Capture to CRM</li>
+                        </ul>
                     </div>
+
                     <div class="service-card reveal">
-                        <span class="service-num">03</span>
-                        <h3>AI & Business Automation</h3>
-                        <p>AI-powered workflows and integrations that help businesses save time and operate smarter.</p>
+                        <div class="service-icon-row">
+                            <div class="service-icon"><i class="ph ph-robot"></i></div>
+                            <span class="service-num">03</span>
+                        </div>
+                        <h3>AI Agents &amp; Custom CRMs</h3>
+                        <p>Intelligent AI assistants, automated follow-up workflows, and custom internal CRM portals built around your sales team.</p>
+                        <ul class="deliverables-list">
+                            <li><i class="ph ph-check-circle"></i> OpenAI / Gemini / Voiceflow Agents</li>
+                            <li><i class="ph ph-check-circle"></i> n8n &amp; Webhook Orchestration</li>
+                            <li><i class="ph ph-check-circle"></i> Role-Based Lead Dashboards</li>
+                        </ul>
                     </div>
+
                     <div class="service-card reveal">
-                        <span class="service-num">04</span>
-                        <h3>Video Production</h3>
-                        <p>Professional short-form videos, reels, promotional content and social media videos.</p>
-                    </div>
-                    <div class="service-card reveal">
-                        <span class="service-num">05</span>
-                        <h3>UGC Content</h3>
-                        <p>Authentic user-generated-style content for products, brands, social media and advertising.</p>
+                        <div class="service-icon-row">
+                            <div class="service-icon"><i class="ph ph-film-slate"></i></div>
+                            <span class="service-num">04</span>
+                        </div>
+                        <h3>Video Production &amp; UGC</h3>
+                        <p>Scroll-stopping commercial reels, AI-enhanced brand films, and authentic UGC video creatives built for Instagram &amp; Meta Ads.</p>
+                        <ul class="deliverables-list">
+                            <li><i class="ph ph-check-circle"></i> High-Retention Reels &amp; Ad Edits</li>
+                            <li><i class="ph ph-check-circle"></i> Brand Storytelling &amp; Motion Graphics</li>
+                            <li><i class="ph ph-check-circle"></i> Product &amp; Service UGC Campaigns</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- About -->
-        <section id="about" style="background-image: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.95)), url('assets/images/contact_bg.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <!-- About Preview -->
+        <section id="about" style="background-image: linear-gradient(rgba(10, 10, 10, 0.84), rgba(0, 0, 0, 0.96)), url('assets/images/contact_bg.jpg'); background-size: cover; background-position: center;">
             <div class="container about-content">
-                <div class="about-visual reveal" style="overflow:hidden; border: 1px solid var(--border-subtle);"><img src="assets/images/about_visual.jpg" alt="Briz Patel" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;"></div>
+                <div class="about-visual reveal">
+                    <img src="assets/images/about_visual.jpg" alt="Briz Patel — Founder of Briz AiWeb Studio" loading="lazy">
+                </div>
                 <div class="about-text reveal">
-                    <h3>Behind the pixels.<br>I'm Briz — a creative developer working at the intersection of design, technology and business.</h3>
-                    <p>I don't just build websites. I create digital experiences that are beautiful, fast, functional and memorable.</p>
-                    <p>My approach is rooted in the belief that great engineering should be invisible to the user, allowing the design and content to take center stage. I obsess over the micro-interactions, the typography, and the performance metrics that separate good sites from exceptional ones.</p>
+                    <span class="eyebrow">About Briz Patel</span>
+                    <h2>Behind the pixels — building at the intersection of design, AI &amp; business growth.</h2>
+                    <p>I don't just ship static brochures. Through <strong>Briz AiWeb Studio</strong>, I architect complete digital growth engines: pairing luxury web design with live payment systems, custom CRMs, and automated WhatsApp sales agents.</p>
+                    <p>Great engineering should feel effortless to your customer while working tirelessly behind the scenes to capture, qualify, and close leads 24 hours a day.</p>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem;">
+                        <a href="about.html" class="btn btn-primary">Read My Story &amp; Process &rarr;</a>
+                        <a href="tech.html" class="btn btn-outline">Explore Tech Stack</a>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Process -->
-        <section id="process" style="background-image: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.95)), url('assets/images/process_bg.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <!-- Process Summary -->
+        <section id="process" style="background-image: linear-gradient(rgba(10, 10, 10, 0.84), rgba(0, 0, 0, 0.96)), url('assets/images/process_bg.jpg'); background-size: cover; background-position: center;">
             <div class="container">
                 <div class="section-header reveal">
-                    <h2>The Process</h2>
+                    <span class="eyebrow">How We Ship</span>
+                    <h2>The 5-Step Execution Blueprint</h2>
+                    <p>A transparent, high-velocity workflow from initial strategy call to global production deployment.</p>
                 </div>
                 <div class="process-timeline">
                     <div class="process-step reveal">
-                        <span class="process-num">01</span>
+                        <span class="process-num">STEP 01</span>
                         <h4>Discover</h4>
-                        <p>Understanding the brand, audience, and goals.</p>
+                        <p>Deep dive into your business model, target audience, and conversion goals.</p>
                     </div>
                     <div class="process-step reveal">
-                        <span class="process-num">02</span>
+                        <span class="process-num">STEP 02</span>
                         <h4>Design</h4>
-                        <p>Wireframes, typography, and visual direction.</p>
+                        <p>High-contrast UI architecture, wireframes, copy direction, and interactive prototypes.</p>
                     </div>
                     <div class="process-step reveal">
-                        <span class="process-num">03</span>
-                        <h4>Build</h4>
-                        <p>Clean code, scalable architecture, and motion.</p>
+                        <span class="process-num">STEP 03</span>
+                        <h4>Engineer</h4>
+                        <p>Clean full-stack code, API &amp; payment wiring, and WhatsApp/AI automation setup.</p>
                     </div>
                     <div class="process-step reveal">
-                        <span class="process-num">04</span>
+                        <span class="process-num">STEP 04</span>
                         <h4>Refine</h4>
-                        <p>Performance optimization and cross-device testing.</p>
+                        <p>Core Web Vitals optimization, mobile stress-testing, and security verification.</p>
                     </div>
                     <div class="process-step reveal">
-                        <span class="process-num">05</span>
+                        <span class="process-num">STEP 05</span>
                         <h4>Launch</h4>
-                        <p>Deployment, SEO indexing, and hand-off.</p>
+                        <p>Zero-downtime deployment, custom domain &amp; SSL, SEO indexing, and team handoff.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Tech Stack -->
-        <section id="tech" style="background-image: linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)), url('assets/images/tech_bg.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
-            <div class="container">
-                <div class="section-header reveal">
-                    <h2>Technology Stack</h2>
-                </div>
-                <div class="tech-categories">
-                    <div class="tech-category reveal">
-                        <h4>Development</h4>
-                        <ul class="tech-list">
-                            <li><i class="ph ph-atom"></i> React / Next.js</li>
-                            <li><i class="ph ph-file-js"></i> JavaScript / TS</li>
-                            <li><i class="ph ph-node-logo"></i> Node.js & Supabase</li>
-                            <li><i class="ph ph-triangle"></i> Vercel</li>
-                        </ul>
-                    </div>
-                    <div class="tech-category reveal">
-                        <h4>Automation & AI</h4>
-                        <ul class="tech-list">
-                            <li><i class="ph ph-whatsapp-logo"></i> WhatsApp API</li>
-                            <li><i class="ph ph-robot"></i> Voiceflow</li>
-                            <li><i class="ph ph-brain"></i> OpenAI Models</li>
-                            <li><i class="ph ph-lightning"></i> Workflow Automation</li>
-                        </ul>
-                    </div>
-                    <div class="tech-category reveal">
-                        <h4>Video & Content</h4>
-                        <ul class="tech-list">
-                            <li><i class="ph ph-video-camera"></i> Premiere Pro</li>
-                            <li><i class="ph ph-scissors"></i> CapCut</li>
-                            <li><i class="ph ph-image"></i> DaVinci Resolve</li>
-                            <li><i class="ph ph-figma-logo"></i> Figma</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" style="background-image: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.95)), url('assets/images/contact_globe_bg.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <!-- Contact Section -->
+        <section id="contact" style="background-image: linear-gradient(rgba(10, 10, 10, 0.76), rgba(0, 0, 0, 0.96)), url('assets/images/contact_globe_bg.jpg'); background-size: cover; background-position: center;">
             <div class="container contact-grid">
                 <div class="contact-info reveal">
-                    <h2 style="font-size: clamp(2.5rem, 4vw, 4rem); font-weight: 800; line-height: 1.1; text-transform: uppercase; margin-bottom: 1.5rem; letter-spacing: -1px;">Want to<br>collaborate<br>or build<br><span style="color: var(--text-secondary);">remarkable<br>technology?</span></h2>
-                    
-                    <div style="margin-top: 4rem;">
-                        <p style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Or reach out directly</p>
-                        <a href="mailto:contact@brizpatel.online" style="color: var(--text-primary); font-size: 1.2rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="ph ph-envelope-simple"></i> contact@brizpatel.online</a>
-                        <br><br>
-                        <a href="tel:+918799036132" style="color: var(--text-primary); font-size: 1.2rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="ph ph-phone"></i> +91 8799036132</a>
+                    <span class="eyebrow">Let's Build Together</span>
+                    <h2 style="font-size: clamp(2.3rem, 4vw, 3.8rem); font-weight: 800; line-height: 1.08; text-transform: uppercase; margin-bottom: 1.25rem;">Ready to launch<br>or automate<br><span style="color: var(--text-secondary);">your next big<br>digital move?</span></h2>
+                    <p style="font-size: 1.08rem; max-width: 460px;">Tell me what you're building and I'll reply with a clear roadmap, timeline, and investment estimate.</p>
+
+                    <div class="contact-cards">
+                        <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer" class="contact-channel">
+                            <div class="contact-channel-icon" style="color: #25D366;"><i class="ph ph-whatsapp-logo"></i></div>
+                            <div>
+                                <span>Fastest Response &bull; WhatsApp</span>
+                                <strong>+91 87990 36132</strong>
+                            </div>
+                        </a>
+                        <a href="mailto:contact@brizpatel.online" class="contact-channel">
+                            <div class="contact-channel-icon"><i class="ph ph-envelope-simple"></i></div>
+                            <div>
+                                <span>Official Email</span>
+                                <strong>contact@brizpatel.online</strong>
+                            </div>
+                        </a>
+                        <a href="tel:+918799036132" class="contact-channel">
+                            <div class="contact-channel-icon"><i class="ph ph-phone-call"></i></div>
+                            <div>
+                                <span>Direct Call</span>
+                                <strong>+91 87990 36132</strong>
+                            </div>
+                        </a>
                     </div>
                 </div>
+
                 <form class="contact-form reveal" id="portfolio-form" action="https://formspree.io/f/xgavwnyn" method="POST">
-                    <h4>LET'S TALK</h4>
-                    <div class="form-group">
-                        <label>Your Name</label>
-                        <input type="text" name="name" placeholder="Enter your name" required>
+                    <h4>START A PROJECT</h4>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="home-name">Your Name</label>
+                            <input id="home-name" type="text" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="home-phone">Phone / WhatsApp</label>
+                            <input id="home-phone" type="tel" name="phone" placeholder="+91 ...">
+                        </div>
                     </div>
                     <div class="form-group">
-                        <label>Email</label>
-                        <input type="email" name="email" placeholder="Enter your email" required>
+                        <label for="home-email">Email Address</label>
+                        <input id="home-email" type="email" name="email" placeholder="you@company.com" required>
                     </div>
                     <div class="form-group">
-                        <label>Service Needed</label>
-                        <select name="project_type" required>
+                        <label for="home-service">Service Needed</label>
+                        <select id="home-service" name="project_type" required>
                             <option value="" disabled selected>Select a service...</option>
-                            <option value="Web Development">Web Development</option>
-                            <option value="WhatsApp Automation">WhatsApp Automation</option>
-                            <option value="AI & Business Automation">AI & Business Automation</option>
-                            <option value="Video Production">Video Production</option>
+                            <option value="Web & SaaS Development">Web &amp; SaaS Development</option>
+                            <option value="WhatsApp Cloud API Automation">WhatsApp Cloud API Automation</option>
+                            <option value="AI Agents & Custom CRM">AI Agents &amp; Custom CRM</option>
+                            <option value="Video Production & Reels">Video Production &amp; Reels</option>
                             <option value="UGC Content Creation">UGC Content Creation</option>
                         </select>
                     </div>
                     <div class="form-group">
-                        <label>Message</label>
-                        <textarea name="message" placeholder="Write your message here..." required style="min-height: 120px;"></textarea>
+                        <label for="home-message">Project Details</label>
+                        <textarea id="home-message" name="message" placeholder="Tell me about your goals, timeline, or current website..." required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 8px;">SUBMIT</button>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Project Inquiry &rarr;</button>
                 </form>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-inner">
-            <div class="footer-logo">BRIZ PATEL</div>
-            <div class="footer-links">
-                <a href="#work">Work</a>
-                <a href="#services">Services</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
+    <!-- Multi-Column Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/briz_logo.jpg" alt="Briz Patel Logo">
+                        BRIZ PATEL
+                    </a>
+                    <p>Founder of <strong>Briz AiWeb Studio</strong>. Crafting high-converting web platforms, Meta WhatsApp AI automations, custom CRMs, and commercial video systems.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                        <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61594731526115" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="https://github.com/kananibrijeshkumar-dev" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="ph ph-github-logo"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Pages</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Selected Work</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About &amp; Process</a></li>
+                        <li><a href="tech.html">Tech Stack</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Solutions</h5>
+                    <ul>
+                        <li><a href="services.html">Custom Web &amp; E-Commerce</a></li>
+                        <li><a href="services.html">WhatsApp Cloud Automation</a></li>
+                        <li><a href="services.html">AI Agents &amp; CRM Portals</a></li>
+                        <li><a href="services.html">Commercial Video &amp; Reels</a></li>
+                        <li><a href="services.html">UGC Brand Creatives</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Contact &amp; Legal</h5>
+                    <ul>
+                        <li><a href="mailto:contact@brizpatel.online">contact@brizpatel.online</a></li>
+                        <li><a href="tel:+918799036132">+91 87990 36132</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="data-deletion.html">Data Deletion</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-social">
-                <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="ph ph-instagram-logo"></i></a>
-                <a href="https://www.facebook.com/profile.php?id=61594731526115" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="ph ph-facebook-logo"></i></a>
-                <a href="#" target="_blank" title="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
-                <a href="#" target="_blank" title="GitHub"><i class="ph ph-github-logo"></i></a>
-                <a href="#" target="_blank" title="Twitter"><i class="ph ph-twitter-logo"></i></a>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Briz Patel &bull; Briz AiWeb Studio. All rights reserved.</span>
+                <div class="footer-bottom-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="data-deletion.html">User Data Deletion</a>
+                </div>
             </div>
-            <div class="copyright">&copy; 2026 Briz Patel</div>
         </div>
     </footer>
 
-    <!-- Interactive Scripts -->
-    <script>
-        // Cursor Glow
-        document.addEventListener('mousemove', (e) => {
-            const glow = document.getElementById('cursor-glow');
-            if(glow && window.innerWidth > 768) {
-                const rect = glow.parentElement.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                glow.style.left = x + 'px';
-                glow.style.top = y + 'px';
-            }
-        });
-
-        // Scroll Reveal Animation (Intersection Observer)
-        const revealElements = document.querySelectorAll('.reveal');
-        
-        const revealCallback = (entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    observer.unobserve(entry.target);
-                }
-            });
-        };
-
-        const revealOptions = {
-            threshold: 0.1,
-            rootMargin: "0px 0px -50px 0px"
-        };
-
-        const revealObserver = new IntersectionObserver(revealCallback, revealOptions);
-        
-        revealElements.forEach(el => {
-            revealObserver.observe(el);
-        });
-
-        // Navbar Hide/Show on Scroll
-        let lastScroll = 0;
-        const nav = document.querySelector('nav');
-        
-        window.addEventListener('scroll', () => {
-            const currentScroll = window.pageYOffset;
-            
-            if (currentScroll <= 0) {
-                nav.style.transform = 'translateY(0)';
-            } else if (currentScroll > lastScroll && currentScroll > 100) {
-                // Scroll Down
-                nav.style.transform = 'translateY(-100%)';
-            } else {
-                // Scroll Up
-                nav.style.transform = 'translateY(0)';
-            }
-            lastScroll = currentScroll;
-        });
-    </script>
-
-    <!-- Voiceflow Chatbot -->
-    <script type="text/javascript">
-      (function(d, t) {
-          var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
-          v.onload = function() {
-            window.voiceflow.chat.load({
-              verify: { projectID: "6a9bbe4f1c51b3ea5d92b751" },
-              url: "https://general-runtime.voiceflow.com",
-              voice: {
-                url: "https://runtime-api.voiceflow.com"
-              },
-              autostart: false
-            }).then(() => {
-                window.voiceflow.chat.proactive.push({ type: "text", payload: { message: "Hi! I am Briz Patel\'s AI Assistant. How can I help you today?" } });
-            });
-          }
-          v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
-      })(document, "script");
-    </script>
-
-    <!-- AJAX Form Submission -->
-    <script>
-        document.getElementById('portfolio-form').addEventListener('submit', async function(event) {
-            event.preventDefault();
-            const form = event.target;
-            const data = new FormData(form);
-            const button = form.querySelector('button');
-            const originalText = button.innerHTML;
-            button.innerHTML = 'Sending...';
-            
-            try {
-                const response = await fetch(form.action, {
-                    method: form.method,
-                    body: data,
-                    headers: { 'Accept': 'application/json' }
-                });
-                
-                if (response.ok) {
-                    form.innerHTML = `
-                        <div style="text-align: center; padding: 4rem 0; animation: fadeInScale 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;">
-                            <div style="display: inline-flex; align-items: center; justify-content: center; width: 80px; height: 80px; border-radius: 50%; background: rgba(37, 211, 102, 0.1); border: 2px solid #25D366; margin-bottom: 1.5rem; color: #25D366;">
-                                <i class="ph ph-check" style="font-size: 3rem;"></i>
-                            </div>
-                            <h3 style="font-size: 2rem; color: #FFF; margin-bottom: 0.5rem; letter-spacing: -0.5px;">Message Sent!</h3>
-                            <p style="color: #a1a1aa; font-size: 1.1rem; line-height: 1.6;">Thank you for reaching out.<br>I'll get back to you shortly.</p>
-                        </div>
-                    `;
-                } else {
-                    alert('Oops! There was a problem submitting your form.');
-                    button.innerHTML = originalText;
-                }
-            } catch (error) {
-                alert('Oops! There was a problem submitting your form.');
-                button.innerHTML = originalText;
-            }
-        });
-    </script>
-
-
+    <script src="assets/site.js"></script>
 </body>
-
 </html>
