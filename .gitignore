@@ -1,2 +1,16 @@
 shree-krishna-bakery/
 .vercel
+
+# Local non-portfolio files & private leads
+*.csv
+leads_*.js
+diwali_leads_dashboard.html
+outstanding_leads.html
+send_leads_mukeshbhai.html
+vimash_leads.html
+private_leads_deploy/
+vimash-whatsapp-bot/
+briz_ai_orchestrator.ts
+code_screen_record_demo.html
+whatsapp_lead_automation.py
+
