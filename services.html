@@ -60,7 +60,10 @@
     </div>
 
     <main>
-        <header class="page-hero" style="background-image: linear-gradient(rgba(5, 5, 5, 0.8), rgba(0, 0, 0, 0.98)), url('assets/images/services_bg.jpg');">
+        <header class="page-hero has-3d-bg">
+            <div class="bg-3d-backdrop" style="background-image: url('assets/images/services_bg.jpg');"></div>
+            <canvas class="bg-3d-canvas" data-bg-scene="cubes"></canvas>
+            <div class="bg-3d-vignette"></div>
             <div class="hero-bg-grid"></div>
             <div class="cursor-glow" id="cursor-glow"></div>
             <div class="container page-hero-content reveal">
@@ -70,7 +73,7 @@
                     <span>Services</span>
                 </div>
                 <div><span class="eyebrow">Studio Capabilities</span></div>
-                <h1>Full-Stack Engineering,<br>AI Automation &amp; Brand Media</h1>
+                <h1>Full-Stack Engineering,<br><span class="text-cyan">AI Automation &amp; Brand Media</span></h1>
                 <p>Modular digital solutions designed to modernize your brand presence, automate lead handling 24/7, and scale revenue cleanly.</p>
             </div>
         </header>
@@ -80,6 +83,13 @@
             <div class="container">
                 <div class="services-grid">
                     <div class="service-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud">
+                                <span class="box-3d-badge">3D // WEB ENGINE</span>
+                                <span>01</span>
+                            </div>
+                            <canvas class="box-3d-canvas" data-scene="web"></canvas>
+                        </div>
                         <div class="service-icon-row">
                             <div class="service-icon"><i class="ph ph-globe-hemisphere-west"></i></div>
                             <span class="service-num">01</span>
@@ -95,6 +105,13 @@
                     </div>
 
                     <div class="service-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud">
+                                <span class="box-3d-badge">3D // SAAS MATRIX</span>
+                                <span>02</span>
+                            </div>
+                            <canvas class="box-3d-canvas" data-scene="ecommerce"></canvas>
+                        </div>
                         <div class="service-icon-row">
                             <div class="service-icon"><i class="ph ph-shopping-bag-open"></i></div>
                             <span class="service-num">02</span>
@@ -110,6 +127,13 @@
                     </div>
 
                     <div class="service-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud">
+                                <span class="box-3d-badge">3D // CLOUD SIGNAL</span>
+                                <span>03</span>
+                            </div>
+                            <canvas class="box-3d-canvas" data-scene="whatsapp"></canvas>
+                        </div>
                         <div class="service-icon-row">
                             <div class="service-icon"><i class="ph ph-whatsapp-logo"></i></div>
                             <span class="service-num">03</span>
@@ -125,6 +149,13 @@
                     </div>
 
                     <div class="service-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud">
+                                <span class="box-3d-badge">3D // NEURAL CORE</span>
+                                <span>04</span>
+                            </div>
+                            <canvas class="box-3d-canvas" data-scene="ai"></canvas>
+                        </div>
                         <div class="service-icon-row">
                             <div class="service-icon"><i class="ph ph-brain"></i></div>
                             <span class="service-num">04</span>
@@ -140,6 +171,13 @@
                     </div>
 
                     <div class="service-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud">
+                                <span class="box-3d-badge">3D // CINEMA OPTICS</span>
+                                <span>05</span>
+                            </div>
+                            <canvas class="box-3d-canvas" data-scene="video"></canvas>
+                        </div>
                         <div class="service-icon-row">
                             <div class="service-icon"><i class="ph ph-film-strip"></i></div>
                             <span class="service-num">05</span>
@@ -155,6 +193,13 @@
                     </div>
 
                     <div class="service-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud">
+                                <span class="box-3d-badge">3D // UGC STUDIO</span>
+                                <span>06</span>
+                            </div>
+                            <canvas class="box-3d-canvas" data-scene="ugc"></canvas>
+                        </div>
                         <div class="service-icon-row">
                             <div class="service-icon"><i class="ph ph-camera"></i></div>
                             <span class="service-num">06</span>
@@ -168,6 +213,127 @@
                             <li><i class="ph ph-check-circle"></i> Rapid Turnaround Creative Packages</li>
                         </ul>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investment Packages & Direct Razorpay Checkout -->
+        <section id="packages">
+            <div class="container">
+                <div class="section-header-row reveal">
+                    <div>
+                        <span class="eyebrow">Transparent Investment &amp; Instant Kickoff</span>
+                        <h2>Packages &amp; <span class="text-cyan">Direct Checkout</span></h2>
+                        <p>Reserve your build slot immediately with a secure 50% kickoff deposit via Razorpay (Cards, UPI, GPay &amp; International).</p>
+                    </div>
+                    <div class="currency-toggle-wrap" role="group" aria-label="Select Currency">
+                        <button type="button" class="currency-btn active" data-currency="USD">🇺🇸 International (USD $)</button>
+                        <button type="button" class="currency-btn" data-currency="INR">🇮🇳 India (INR ₹)</button>
+                    </div>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Tier 01 -->
+                    <div class="pricing-card reveal">
+                        <span class="pricing-tier-tag">01 // LAUNCHPAD</span>
+                        <h3>Custom Web &amp; Brand System</h3>
+                        <p class="pricing-desc">High-converting Next.js / React business platform engineered for speed, SEO authority, and instant lead capture.</p>
+                        <div class="pricing-amount-box">
+                            <div class="pricing-price" data-usd="950" data-inr="34999">$950</div>
+                            <span class="pricing-deposit-note" data-usd="475" data-inr="17500" data-prefix="Kickoff Deposit (50%): ">Kickoff Deposit (50%): $475</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="ph ph-check-circle"></i> Custom Luxury UI/UX + 3D Motion Interactions</li>
+                            <li><i class="ph ph-check-circle"></i> Up to 7 Responsive Pages &amp; Clean URLs</li>
+                            <li><i class="ph ph-check-circle"></i> Technical SEO, JSON-LD Schema &amp; Search Console</li>
+                            <li><i class="ph ph-check-circle"></i> WhatsApp Direct &amp; Form Lead Routing</li>
+                            <li><i class="ph ph-check-circle"></i> Global Vercel Edge Deployment &amp; SSL</li>
+                        </ul>
+                        <div class="pricing-actions">
+                            <button type="button" class="btn btn-primary" data-pay-plan="Launchpad Website (50% Kickoff Deposit)" data-pay-usd="475" data-pay-inr="17500">
+                                Pay 50% Deposit &rarr;
+                            </button>
+                            <button type="button" class="btn btn-outline" data-pay-plan="Launchpad Website (Full Package)" data-pay-usd="950" data-pay-inr="34999">
+                                Pay Full Amount
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tier 02 (Featured) -->
+                    <div class="pricing-card featured reveal">
+                        <span class="popular-ribbon">Most Popular</span>
+                        <span class="pricing-tier-tag">02 // GROWTH AI + CRM</span>
+                        <h3>Full-Stack + WhatsApp AI + CRM</h3>
+                        <p class="pricing-desc">Complete revenue system pairing a full-stack web or e-commerce store with 24/7 Meta WhatsApp AI &amp; custom CRM.</p>
+                        <div class="pricing-amount-box">
+                            <div class="pricing-price" data-usd="2400" data-inr="84999">$2,400</div>
+                            <span class="pricing-deposit-note" data-usd="1200" data-inr="42500" data-prefix="Kickoff Deposit (50%): ">Kickoff Deposit (50%): $1,200</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="ph ph-check-circle"></i> Full-Stack Web App or E-Commerce Storefront</li>
+                            <li><i class="ph ph-check-circle"></i> Official Meta WhatsApp Cloud API Onboarding</li>
+                            <li><i class="ph ph-check-circle"></i> 24/7 AI Sales Agent &amp; Broadcast Automation</li>
+                            <li><i class="ph ph-check-circle"></i> Custom Multi-Agent Lead CRM Portal</li>
+                            <li><i class="ph ph-check-circle"></i> Razorpay / Stripe Live Payment Integration</li>
+                        </ul>
+                        <div class="pricing-actions">
+                            <button type="button" class="btn btn-primary" data-pay-plan="Growth AI + WhatsApp CRM (50% Kickoff Deposit)" data-pay-usd="1200" data-pay-inr="42500">
+                                Pay 50% Deposit &rarr;
+                            </button>
+                            <button type="button" class="btn btn-outline" data-pay-plan="Growth AI + WhatsApp CRM (Full Package)" data-pay-usd="2400" data-pay-inr="84999">
+                                Pay Full Amount
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tier 03 -->
+                    <div class="pricing-card reveal">
+                        <span class="pricing-tier-tag">03 // ENTERPRISE SUITE</span>
+                        <h3>Custom SaaS, ERP App &amp; Brand Film</h3>
+                        <p class="pricing-desc">Bespoke SaaS or mobile PWA business app, Odoo/database ERP sync, autonomous AI workflows, and brand video production.</p>
+                        <div class="pricing-amount-box">
+                            <div class="pricing-price" data-usd="4800" data-inr="165000">$4,800</div>
+                            <span class="pricing-deposit-note" data-usd="1500" data-inr="50000" data-prefix="Milestone 1 Kickoff: ">Milestone 1 Kickoff: $1,500</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="ph ph-check-circle"></i> Custom Multi-Tenant SaaS or Mobile/Web App</li>
+                            <li><i class="ph ph-check-circle"></i> Odoo ERP / Supabase Enterprise Architecture</li>
+                            <li><i class="ph ph-check-circle"></i> Multi-Channel AI Agents (Web + WhatsApp + IG)</li>
+                            <li><i class="ph ph-check-circle"></i> Official Commercial Showreel + 3 UGC Ad Reels</li>
+                            <li><i class="ph ph-check-circle"></i> Priority Engineering Support &amp; Full IP Handover</li>
+                        </ul>
+                        <div class="pricing-actions">
+                            <button type="button" class="btn btn-primary" data-pay-plan="Enterprise Suite (Milestone 1 Kickoff)" data-pay-usd="1500" data-pay-inr="50000">
+                                Pay Kickoff Milestone &rarr;
+                            </button>
+                            <button type="button" class="btn btn-outline" data-open-custom-pay="true">
+                                Pay Custom Invoice
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Invoice & 1-on-1 Strategy Call Bar -->
+                <div class="custom-pay-strip reveal">
+                    <div>
+                        <h4 style="font-size: 1.25rem; margin-bottom: 0.3rem;">Have a Custom Proposal, Retainer, or Invoice Number?</h4>
+                        <p style="font-size: 0.94rem; margin: 0;">Pay any custom milestone amount or book a 1-on-1 Architecture Strategy Call (<span data-usd="99" data-inr="4999">$99</span> — 100% credited to your build).</p>
+                    </div>
+                    <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
+                        <button type="button" class="btn btn-outline" data-pay-plan="1-on-1 AI & Web Architecture Strategy Call" data-pay-usd="99" data-pay-inr="4999">
+                            <i class="ph ph-calendar-check"></i> Book Strategy Call
+                        </button>
+                        <button type="button" class="btn btn-primary" data-open-custom-pay="true">
+                            <i class="ph ph-credit-card"></i> Pay Custom Amount / Invoice &rarr;
+                        </button>
+                    </div>
+                </div>
+
+                <div class="payment-trust-bar reveal">
+                    <span class="payment-trust-pill"><i class="ph ph-lock-key"></i> 256-Bit SSL Encrypted via Razorpay</span>
+                    <span class="payment-trust-pill"><i class="ph ph-credit-card"></i> Visa &bull; Mastercard &bull; Amex</span>
+                    <span class="payment-trust-pill"><i class="ph ph-qr-code"></i> UPI &bull; GPay &bull; PhonePe &bull; NetBanking</span>
+                    <span class="payment-trust-pill"><i class="ph ph-receipt"></i> Instant GST / Commercial Receipt</span>
                 </div>
             </div>
         </section>

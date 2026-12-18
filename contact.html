@@ -60,7 +60,10 @@
     </div>
 
     <main>
-        <header class="page-hero" style="background-image: linear-gradient(rgba(5, 5, 5, 0.8), rgba(0, 0, 0, 0.98)), url('assets/images/contact_globe_bg.jpg');">
+        <header class="page-hero has-3d-bg">
+            <div class="bg-3d-backdrop" style="background-image: url('assets/images/contact_globe_bg.jpg');"></div>
+            <canvas class="bg-3d-canvas" data-bg-scene="globe"></canvas>
+            <div class="bg-3d-vignette"></div>
             <div class="hero-bg-grid"></div>
             <div class="cursor-glow" id="cursor-glow"></div>
             <div class="container page-hero-content reveal">
@@ -75,7 +78,7 @@
                         Taking New Client Projects
                     </span>
                 </div>
-                <h1>Let's Build Something<br>Remarkable Together</h1>
+                <h1>Let's Build Something<br><span class="text-cyan">Remarkable Together</span></h1>
                 <p>Share your project vision using the brief below or message directly on WhatsApp for an immediate conversation.</p>
             </div>
         </header>
@@ -88,6 +91,14 @@
                     <p style="font-size: 1.05rem;">Based in Ahmedabad, Gujarat, India — serving founders, industrial manufacturers, clinics, and brands globally.</p>
 
                     <div class="contact-cards">
+                        <a href="#" data-open-custom-pay="true" class="contact-channel" style="border-color: rgba(0, 216, 255, 0.45); background: linear-gradient(135deg, rgba(0, 216, 255, 0.12) 0%, rgba(10, 16, 26, 0.9) 100%);">
+                            <div class="contact-channel-icon" style="color: var(--cyan); border: 1px solid rgba(0, 216, 255, 0.35);"><i class="ph ph-credit-card"></i></div>
+                            <div>
+                                <span>Instant Razorpay Checkout &bull; USD $ / INR ₹</span>
+                                <strong>Pay Project Deposit or Custom Invoice &rarr;</strong>
+                            </div>
+                        </a>
+
                         <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer" class="contact-channel">
                             <div class="contact-channel-icon" style="color: #25D366;"><i class="ph ph-whatsapp-logo"></i></div>
                             <div>

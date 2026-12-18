@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Technology Stack &amp; Architecture — Briz Patel | Briz AiWeb Studio</title>
-    <meta name="description" content="Explore the modern engineering stack behind Briz AiWeb Studio: Next.js, React, TypeScript, Node.js, Supabase, Vercel, Meta WhatsApp Cloud API, AI LLMs, and Cinema Editing tools.">
+    <meta name="description"
+        content="Explore the modern engineering stack behind Briz AiWeb Studio: Next.js, React, TypeScript, Node.js, Supabase, Vercel, Meta WhatsApp Cloud API, AI LLMs, and Cinema Editing tools.">
 
     <meta property="og:title" content="Technology Stack & Architecture — Briz Patel">
-    <meta property="og:description" content="Frontend, backend, cloud edge, Meta WhatsApp AI automation, and media production stack used by Briz AiWeb Studio.">
+    <meta property="og:description"
+        content="Frontend, backend, cloud edge, Meta WhatsApp AI automation, and media production stack used by Briz AiWeb Studio.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://brizpatel.online/tech">
     <meta property="og:image" content="https://brizpatel.online/assets/images/tech_bg.jpg">
@@ -19,10 +22,13 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <link rel="stylesheet" href="assets/site.css">
 </head>
+
 <body>
 
     <nav class="site-nav">
@@ -49,18 +55,26 @@
     </nav>
 
     <div class="social-sidebar">
-        <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp" class="wa-sidebar-anim">
+        <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp"
+            class="wa-sidebar-anim">
             <div class="wa-bubble-sidebar">Expand your business! Talk with us 🚀</div>
             <i class="ph ph-whatsapp-logo"></i>
         </a>
-        <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer" title="Instagram — @brizaiwebstudio" class="social-icon-link"><i class="ph ph-instagram-logo"></i></a>
-        <a href="https://www.facebook.com/profile.php?id=61594731526115" target="_blank" rel="noopener noreferrer" title="Facebook — Briz AiWeb Studio" class="social-icon-link"><i class="ph ph-facebook-logo"></i></a>
-        <a href="https://github.com/kananibrijeshkumar-dev" target="_blank" rel="noopener noreferrer" title="GitHub" class="social-icon-link"><i class="ph ph-github-logo"></i></a>
-        <a href="mailto:contact@brizpatel.online" title="Email Briz Patel" class="social-icon-link"><i class="ph ph-envelope-simple"></i></a>
+        <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer"
+            title="Instagram — @brizaiwebstudio" class="social-icon-link"><i class="ph ph-instagram-logo"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61594731526115" target="_blank" rel="noopener noreferrer"
+            title="Facebook — Briz AiWeb Studio" class="social-icon-link"><i class="ph ph-facebook-logo"></i></a>
+        <a href="https://github.com/kananibrijeshkumar-dev" target="_blank" rel="noopener noreferrer" title="GitHub"
+            class="social-icon-link"><i class="ph ph-github-logo"></i></a>
+        <a href="mailto:contact@brizpatel.online" title="Email Briz Patel" class="social-icon-link"><i
+                class="ph ph-envelope-simple"></i></a>
     </div>
 
     <main>
-        <header class="page-hero" style="background-image: linear-gradient(rgba(5, 5, 5, 0.8), rgba(0, 0, 0, 0.98)), url('assets/images/tech_bg.jpg');">
+        <header class="page-hero has-3d-bg">
+            <div class="bg-3d-backdrop" style="background-image: url('assets/images/tech_bg.jpg');"></div>
+            <canvas class="bg-3d-canvas" data-bg-scene="servers"></canvas>
+            <div class="bg-3d-vignette"></div>
             <div class="hero-bg-grid"></div>
             <div class="cursor-glow" id="cursor-glow"></div>
             <div class="container page-hero-content reveal">
@@ -70,8 +84,9 @@
                     <span>Technology Stack</span>
                 </div>
                 <div><span class="eyebrow">Engineering Arsenal</span></div>
-                <h1>Modern Stack Built for<br>Speed, Scale &amp; Intelligence</h1>
-                <p>Production-proven frameworks, cloud databases, official Meta APIs, and cinema-grade creative tools chosen for reliability and long-term maintainability.</p>
+                <h1>Modern Stack Built for<br><span class="text-cyan">Speed, Scale &amp; Intelligence</span></h1>
+                <p>Production-proven frameworks, cloud databases, official Meta APIs, and cinema-grade creative tools
+                    chosen for reliability and long-term maintainability.</p>
             </div>
         </header>
 
@@ -80,6 +95,10 @@
             <div class="container">
                 <div class="tech-categories">
                     <div class="tech-category reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // UI LAYER</span><span>01</span></div>
+                            <canvas class="box-3d-canvas" data-scene="web"></canvas>
+                        </div>
                         <h4>01 &bull; Frontend &amp; UI</h4>
                         <ul class="tech-list">
                             <li><i class="ph ph-atom"></i> React &amp; Next.js (App Router)</li>
@@ -91,6 +110,10 @@
                     </div>
 
                     <div class="tech-category reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // CLOUD CORE</span><span>02</span></div>
+                            <canvas class="box-3d-canvas" data-scene="ecommerce"></canvas>
+                        </div>
                         <h4>02 &bull; Backend &amp; Cloud</h4>
                         <ul class="tech-list">
                             <li><i class="ph ph-hexagon"></i> Node.js &amp; Serverless APIs</li>
@@ -102,6 +125,10 @@
                     </div>
 
                     <div class="tech-category reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // AI NEURAL</span><span>03</span></div>
+                            <canvas class="box-3d-canvas" data-scene="ai"></canvas>
+                        </div>
                         <h4>03 &bull; AI &amp; Automation</h4>
                         <ul class="tech-list">
                             <li><i class="ph ph-whatsapp-logo"></i> Meta WhatsApp Cloud API</li>
@@ -113,6 +140,10 @@
                     </div>
 
                     <div class="tech-category reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // OPTICS &amp; FX</span><span>04</span></div>
+                            <canvas class="box-3d-canvas" data-scene="video"></canvas>
+                        </div>
                         <h4>04 &bull; Design &amp; Media</h4>
                         <ul class="tech-list">
                             <li><i class="ph ph-figma-logo"></i> Figma UI/UX Prototyping</li>
@@ -132,29 +163,50 @@
                 <div class="section-header reveal">
                     <span class="eyebrow">Architecture Standards</span>
                     <h2>Why This Stack Wins in Production</h2>
-                    <p>Every tool is selected so your platform loads faster, ranks higher on Google, and scales without costly rewrites.</p>
+                    <p>Every tool is selected so your platform loads faster, ranks higher on Google, and scales without
+                        costly rewrites.</p>
                 </div>
 
                 <div class="pillars-grid">
                     <div class="pillar-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // CI/CD</span><span>01</span></div>
+                            <canvas class="box-3d-canvas" data-scene="crystal"></canvas>
+                        </div>
                         <i class="ph ph-git-branch"></i>
                         <h4>Git-Driven CI/CD</h4>
-                        <p>Every code update deploys automatically through GitHub &amp; Vercel with instant rollbacks and preview environments.</p>
+                        <p>Every code update deploys automatically through GitHub &amp; Vercel with instant rollbacks
+                            and preview environments.</p>
                     </div>
                     <div class="pillar-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // SECURITY</span><span>02</span></div>
+                            <canvas class="box-3d-canvas" data-scene="ecommerce"></canvas>
+                        </div>
                         <i class="ph ph-lock-key"></i>
                         <h4>Enterprise Security</h4>
-                        <p>End-to-end HTTPS/SSL, Row-Level Security (RLS) on Supabase, verified webhook signatures, and protected API keys.</p>
+                        <p>End-to-end HTTPS/SSL, Row-Level Security (RLS) on Supabase, verified webhook signatures, and
+                            protected API keys.</p>
                     </div>
                     <div class="pillar-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // SEO &amp; AI</span><span>03</span></div>
+                            <canvas class="box-3d-canvas" data-scene="web"></canvas>
+                        </div>
                         <i class="ph ph-magnifying-glass"></i>
                         <h4>Search &amp; AI Ready</h4>
-                        <p>Clean semantic markup, JSON-LD structured schema, XML sitemaps, and Open Graph metadata built into every route.</p>
+                        <p>Clean semantic markup, JSON-LD structured schema, XML sitemaps, and Open Graph metadata built
+                            into every route.</p>
                     </div>
                     <div class="pillar-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // API MESH</span><span>04</span></div>
+                            <canvas class="box-3d-canvas" data-scene="whatsapp"></canvas>
+                        </div>
                         <i class="ph ph-plugs-connected"></i>
                         <h4>API-First Extensibility</h4>
-                        <p>Modular webhook architecture makes connecting your website to Meta Ads, WhatsApp, Razorpay, or Sheets effortless.</p>
+                        <p>Modular webhook architecture makes connecting your website to Meta Ads, WhatsApp, Razorpay,
+                            or Sheets effortless.</p>
                     </div>
                 </div>
             </div>
@@ -166,7 +218,8 @@
                 <div class="cta-banner reveal">
                     <span class="eyebrow">Build With Modern Tech</span>
                     <h2>Need help choosing the right architecture?</h2>
-                    <p>Let's map out the cleanest, fastest stack for your website, SaaS product, or WhatsApp AI workflow.</p>
+                    <p>Let's map out the cleanest, fastest stack for your website, SaaS product, or WhatsApp AI
+                        workflow.</p>
                     <div class="hero-btns">
                         <a href="contact.html" class="btn btn-primary">Talk Architecture &rarr;</a>
                         <a href="projects.html" class="btn btn-outline">See It Live in Projects</a>
@@ -184,12 +237,17 @@
                         <img src="assets/images/briz_logo.jpg" alt="Briz Patel Logo">
                         BRIZ PATEL
                     </a>
-                    <p>Founder of <strong>Briz AiWeb Studio</strong>. Crafting high-converting web platforms, Meta WhatsApp AI automations, custom CRMs, and commercial video systems.</p>
+                    <p>Founder of <strong>Briz AiWeb Studio</strong>. Crafting high-converting web platforms, Meta
+                        WhatsApp AI automations, custom CRMs, and commercial video systems.</p>
                     <div class="footer-social">
-                        <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
-                        <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="ph ph-instagram-logo"></i></a>
-                        <a href="https://www.facebook.com/profile.php?id=61594731526115" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="ph ph-facebook-logo"></i></a>
-                        <a href="https://github.com/kananibrijeshkumar-dev" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="ph ph-github-logo"></i></a>
+                        <a href="https://wa.me/918799036132" target="_blank" rel="noopener noreferrer"
+                            title="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                        <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer"
+                            title="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61594731526115" target="_blank"
+                            rel="noopener noreferrer" title="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="https://github.com/kananibrijeshkumar-dev" target="_blank" rel="noopener noreferrer"
+                            title="GitHub"><i class="ph ph-github-logo"></i></a>
                     </div>
                 </div>
 
@@ -241,4 +299,5 @@
 
     <script src="assets/site.js"></script>
 </body>
+
 </html>

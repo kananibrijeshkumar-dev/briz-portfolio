@@ -60,7 +60,10 @@
     </div>
 
     <main>
-        <header class="page-hero" style="background-image: linear-gradient(rgba(5, 5, 5, 0.8), rgba(0, 0, 0, 0.98)), url('assets/images/contact_bg.jpg');">
+        <header class="page-hero has-3d-bg">
+            <div class="bg-3d-backdrop" style="background-image: url('assets/images/contact_bg.jpg');"></div>
+            <canvas class="bg-3d-canvas" data-bg-scene="cubes"></canvas>
+            <div class="bg-3d-vignette"></div>
             <div class="hero-bg-grid"></div>
             <div class="cursor-glow" id="cursor-glow"></div>
             <div class="container page-hero-content reveal">
@@ -70,7 +73,7 @@
                     <span>About &amp; Process</span>
                 </div>
                 <div><span class="eyebrow">Founder &amp; Creative Technologist</span></div>
-                <h1>Design Precision Meets<br>Autonomous Engineering</h1>
+                <h1>Design Precision Meets<br><span class="text-cyan">Autonomous Engineering</span></h1>
                 <p>Building next-generation web experiences, AI workflows, and high-converting digital brands from Ahmedabad, India for ambitious businesses everywhere.</p>
             </div>
         </header>
@@ -106,21 +109,37 @@
 
                 <div class="pillars-grid">
                     <div class="pillar-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // EDGE SPEED</span><span>01</span></div>
+                            <canvas class="box-3d-canvas" data-scene="web"></canvas>
+                        </div>
                         <i class="ph ph-lightning"></i>
                         <h4>Sub-Second Speed</h4>
                         <p>Edge-deployed assets, clean code, and Core Web Vitals tuning so visitors never bounce waiting for a page to render.</p>
                     </div>
                     <div class="pillar-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // PRECISION UX</span><span>02</span></div>
+                            <canvas class="box-3d-canvas" data-scene="crystal"></canvas>
+                        </div>
                         <i class="ph ph-target"></i>
                         <h4>Conversion-First UX</h4>
                         <p>Every headline, CTA, WhatsApp trigger, and checkout step is structured around turning curious visitors into paying clients.</p>
                     </div>
                     <div class="pillar-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // AUTO SYNC</span><span>03</span></div>
+                            <canvas class="box-3d-canvas" data-scene="whatsapp"></canvas>
+                        </div>
                         <i class="ph ph-arrows-clockwise"></i>
                         <h4>Automation-Native</h4>
                         <p>Leads never sit cold in an inbox — forms route directly into AI WhatsApp replies and real-time CRM dashboards.</p>
                     </div>
                     <div class="pillar-card reveal">
+                        <div class="box-3d-stage">
+                            <div class="box-3d-hud"><span class="box-3d-badge">3D // CLIENT VAULT</span><span>04</span></div>
+                            <canvas class="box-3d-canvas" data-scene="ecommerce"></canvas>
+                        </div>
                         <i class="ph ph-shield-check"></i>
                         <h4>Full Client Ownership</h4>
                         <p>Clean Git repositories, verified custom domains, SSL security, and transparent handover documentation from day one.</p>
@@ -130,7 +149,10 @@
         </section>
 
         <!-- Detailed 5-Step Process -->
-        <section style="background-image: linear-gradient(rgba(10, 10, 10, 0.85), rgba(0, 0, 0, 0.97)), url('assets/images/process_bg.jpg'); background-size: cover; background-position: center;">
+        <section class="has-3d-bg">
+            <div class="bg-3d-backdrop" style="background-image: url('assets/images/process_bg.jpg');"></div>
+            <canvas class="bg-3d-canvas" data-bg-scene="pipeline"></canvas>
+            <div class="bg-3d-vignette"></div>
             <div class="container">
                 <div class="section-header reveal">
                     <span class="eyebrow">Execution Workflow</span>

@@ -61,7 +61,10 @@
 
     <main>
         <!-- Page Hero -->
-        <header class="page-hero" style="background-image: linear-gradient(rgba(5, 5, 5, 0.8), rgba(0, 0, 0, 0.98)), url('assets/images/hero_3d_design.jpg');">
+        <header class="page-hero has-3d-bg">
+            <div class="bg-3d-backdrop" style="background-image: url('assets/images/hero_3d_design.jpg');"></div>
+            <canvas class="bg-3d-canvas" data-bg-scene="torus"></canvas>
+            <div class="bg-3d-vignette"></div>
             <div class="hero-bg-grid"></div>
             <div class="cursor-glow" id="cursor-glow"></div>
             <div class="container page-hero-content reveal">
@@ -71,7 +74,7 @@
                     <span>Selected Work</span>
                 </div>
                 <div><span class="eyebrow">Production Portfolio</span></div>
-                <h1>Engineered to Perform.<br>Built to Convert.</h1>
+                <h1>Engineered to Perform.<br><span class="text-cyan">Built to Convert.</span></h1>
                 <p>A curated index of live client websites, industrial e-commerce platforms, custom CRM systems, WhatsApp AI sales agents, and commercial media productions.</p>
             </div>
         </header>
@@ -80,15 +83,123 @@
         <section>
             <div class="container">
                 <div class="filter-bar reveal">
-                    <button class="filter-pill active" data-filter="all">All Work (9)</button>
+                    <button class="filter-pill active" data-filter="all">All Systems (11)</button>
+                    <button class="filter-pill" data-filter="apps">Enterprise CRM &amp; Apps</button>
                     <button class="filter-pill" data-filter="ecommerce">E-Commerce &amp; Industrial</button>
                     <button class="filter-pill" data-filter="consumer">Travel, Healthcare &amp; Lifestyle</button>
-                    <button class="filter-pill" data-filter="ai">AI, WhatsApp &amp; CRM</button>
-                    <button class="filter-pill" data-filter="media">Entertainment &amp; Video</button>
+                    <button class="filter-pill" data-filter="media">Entertainment &amp; Brand Film</button>
                 </div>
 
                 <div class="catalog-grid">
-                    <!-- 1. Jay Ambe Food Machinery -->
+                    <!-- 1. Briz Enterprise AI CRM (crm.brizpatel.online) -->
+                    <article class="catalog-card reveal" data-category="apps">
+                        <div class="catalog-app-thumb">
+                            <div class="catalog-app-top">
+                                <span class="mock-url-pill">crm.brizpatel.online</span>
+                                <span class="mock-live-pill">Cloud API Live</span>
+                            </div>
+                            <div class="catalog-app-metrics">
+                                <div class="catalog-app-metric">
+                                    <span>Meta Cloud Delivery</span>
+                                    <strong>99.8% Live</strong>
+                                </div>
+                                <div class="catalog-app-metric">
+                                    <span>AI Qualification</span>
+                                    <strong>&lt; 1.2s Reply</strong>
+                                </div>
+                            </div>
+                            <div class="mock-row" style="padding: 0.5rem 0.7rem;">
+                                <span class="mock-row-title"><i class="ph ph-whatsapp-logo"></i> Multi-Agent WhatsApp CRM</span>
+                                <span class="mock-tag mock-tag-green">SaaS</span>
+                            </div>
+                        </div>
+                        <div class="catalog-body">
+                            <span class="project-cat">Proprietary SaaS &bull; Meta WhatsApp Cloud API</span>
+                            <h3>Briz Enterprise AI CRM</h3>
+                            <p>Production multi-agent CRM platform with direct Meta WhatsApp Cloud API delivery, automated lead routing, broadcast templates, and AI conversational sales assistant.</p>
+                            <div class="project-tech" style="margin-bottom: 1.25rem;">
+                                <span>crm.brizpatel.online</span><span>Meta Cloud API</span><span>Supabase</span>
+                            </div>
+                            <div class="catalog-footer">
+                                <a href="https://crm.brizpatel.online/" target="_blank" rel="noopener noreferrer" class="catalog-link" style="color: var(--cyan);">Launch CRM App <i class="ph ph-arrow-up-right"></i></a>
+                                <a href="contact.html" class="catalog-link">License <i class="ph ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Jay Ambe Operations & Lead App -->
+                    <article class="catalog-card reveal" data-category="apps ecommerce">
+                        <div class="catalog-app-thumb">
+                            <div class="catalog-app-top">
+                                <span class="mock-url-pill">Jay Ambe App &bull; ERP Sync</span>
+                                <span class="mock-live-pill">Odoo Active</span>
+                            </div>
+                            <div class="catalog-app-metrics">
+                                <div class="catalog-app-metric">
+                                    <span>ERP Integration</span>
+                                    <strong>Odoo Live</strong>
+                                </div>
+                                <div class="catalog-app-metric">
+                                    <span>Lead Automation</span>
+                                    <strong>WhatsApp Bot</strong>
+                                </div>
+                            </div>
+                            <div class="mock-row" style="padding: 0.5rem 0.7rem;">
+                                <span class="mock-row-title"><i class="ph ph-device-mobile-camera"></i> Industrial Sales &amp; Quotation App</span>
+                                <span class="mock-tag mock-tag-cyan">Web &amp; Mobile</span>
+                            </div>
+                        </div>
+                        <div class="catalog-body">
+                            <span class="project-cat">Enterprise App &bull; Odoo ERP + WhatsApp</span>
+                            <h3>Jay Ambe Sales &amp; Operations App</h3>
+                            <p>Custom mobile-ready industrial sales app synchronizing Odoo ERP lead tables, automated WhatsApp machinery quotations, and real-time sales rep pipelines.</p>
+                            <div class="project-tech" style="margin-bottom: 1.25rem;">
+                                <span>PWA Mobile App</span><span>Odoo ERP API</span><span>WhatsApp Cloud</span>
+                            </div>
+                            <div class="catalog-footer">
+                                <a href="https://jayambefoodmachinery.com/" target="_blank" rel="noopener noreferrer" class="catalog-link" style="color: var(--cyan);">Visit Ecosystem <i class="ph ph-arrow-up-right"></i></a>
+                                <a href="contact.html" class="catalog-link">App Demo <i class="ph ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. MNP Holidays Agency CRM & App (crm.mnpholidays.com) -->
+                    <article class="catalog-card reveal" data-category="apps consumer">
+                        <div class="catalog-app-thumb">
+                            <div class="catalog-app-top">
+                                <span class="mock-url-pill">crm.mnpholidays.com</span>
+                                <span class="mock-live-pill">Live App</span>
+                            </div>
+                            <div class="catalog-app-metrics">
+                                <div class="catalog-app-metric">
+                                    <span>Travel Pipeline</span>
+                                    <strong>Multi-Agent</strong>
+                                </div>
+                                <div class="catalog-app-metric">
+                                    <span>Itinerary Quotes</span>
+                                    <strong>Automated</strong>
+                                </div>
+                            </div>
+                            <div class="mock-row" style="padding: 0.5rem 0.7rem;">
+                                <span class="mock-row-title"><i class="ph ph-airplane-tilt"></i> Travel CRM &amp; Booking Companion</span>
+                                <span class="mock-tag mock-tag-green">Travel SaaS</span>
+                            </div>
+                        </div>
+                        <div class="catalog-body">
+                            <span class="project-cat">Travel Tech App &bull; Agency Sales CRM</span>
+                            <h3>MNP Holidays App &amp; CRM</h3>
+                            <p>Dedicated travel agency CRM and mobile booking management app (`crm.mnpholidays.com`) powering international tour inquiries, agent assignments, and traveler follow-ups.</p>
+                            <div class="project-tech" style="margin-bottom: 1.25rem;">
+                                <span>crm.mnpholidays.com</span><span>Next.js</span><span>Travel CRM</span>
+                            </div>
+                            <div class="catalog-footer">
+                                <a href="https://crm.mnpholidays.com/" target="_blank" rel="noopener noreferrer" class="catalog-link" style="color: var(--cyan);">Launch MNP App <i class="ph ph-arrow-up-right"></i></a>
+                                <a href="https://mnp-holydays.vercel.app/" target="_blank" rel="noopener noreferrer" class="catalog-link">Web Portal <i class="ph ph-arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Jay Ambe Food Machinery E-Commerce -->
                     <article class="catalog-card reveal" data-category="ecommerce">
                         <div class="catalog-thumb">
                             <img src="https://api.microlink.io/?url=https://jayambefoodmachinery.com/&screenshot=true&meta=false&embed=screenshot.url" alt="Jay Ambe Food Machinery" loading="lazy">
@@ -107,8 +218,8 @@
                         </div>
                     </article>
 
-                    <!-- 2. MNP Holidays -->
-                    <article class="catalog-card reveal" data-category="consumer ai">
+                    <!-- 5. MNP Holidays Booking Portal -->
+                    <article class="catalog-card reveal" data-category="consumer">
                         <div class="catalog-thumb">
                             <img src="https://api.microlink.io/?url=https://mnp-holydays.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" alt="MNP Holidays" loading="lazy">
                         </div>
@@ -221,40 +332,21 @@
                         </div>
                     </article>
 
-                    <!-- 8. Briz CRM & WhatsApp AI Sales Agent -->
-                    <article class="catalog-card reveal" data-category="ai">
-                        <div class="catalog-thumb">
-                            <img src="assets/images/tech_bg.jpg" alt="Briz CRM & WhatsApp AI Sales Agent" loading="lazy">
-                        </div>
-                        <div class="catalog-body">
-                            <span class="project-cat">SaaS &bull; Meta WhatsApp Cloud API</span>
-                            <h3>Briz CRM &amp; WhatsApp Sales Agent</h3>
-                            <p>End-to-end Meta WhatsApp Cloud API delivery engine, AI conversational lead qualification bot, and multi-agent sales pipeline dashboard.</p>
-                            <div class="project-tech" style="margin-bottom: 1.25rem;">
-                                <span>WhatsApp Cloud API</span><span>Supabase</span><span>AI Agents</span>
-                            </div>
-                            <div class="catalog-footer">
-                                <span style="font-size: 0.8rem; color: var(--text-muted);">Custom Enterprise Deploy</span>
-                                <a href="contact.html" class="catalog-link">Request Demo <i class="ph ph-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 9. Commercial Video Production & UGC -->
+                    <!-- 11. Commercial Video Production & UGC -->
                     <article class="catalog-card reveal" data-category="media">
                         <div class="catalog-thumb">
-                            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=900&auto=format&fit=crop" alt="Commercial Video Production & UGC" loading="lazy">
+                            <video id="catalog-promo-video" src="assets/videos/briz-aiweb-studio-promo.mp4" autoplay loop muted playsinline preload="metadata"></video>
                         </div>
                         <div class="catalog-body">
-                            <span class="project-cat">Media Production &bull; Reels &amp; UGC</span>
-                            <h3>Commercial Video &amp; AI Reels</h3>
-                            <p>High-retention promotional edits, cinematic brand reels, color grading, and UGC ad creatives engineered for Instagram, Facebook, and YouTube growth.</p>
+                            <span class="project-cat">Brand Film &bull; Motion &amp; AI Reels</span>
+                            <h3>Briz AiWeb Studio Promo &amp; Reels</h3>
+                            <p>High-retention brand launch films, kinetic typography, sound design, and AI-powered social reels built for maximum conversion and brand authority.</p>
                             <div class="project-tech" style="margin-bottom: 1.25rem;">
-                                <span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span>
+                                <span>Motion Design</span><span>Sound Engineering</span><span>AI Video</span>
                             </div>
                             <div class="catalog-footer">
-                                <span style="font-size: 0.8rem; color: var(--text-muted);">@brizaiwebstudio</span>
-                                <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer" class="catalog-link">Watch Reels <i class="ph ph-instagram-logo"></i></a>
+                                <a href="#" data-toggle-video="catalog-promo-video" class="catalog-link" style="color: var(--cyan);">Play With Sound <i class="ph ph-speaker-slash"></i></a>
+                                <a href="https://www.instagram.com/brizaiwebstudio/" target="_blank" rel="noopener noreferrer" class="catalog-link">More Reels <i class="ph ph-instagram-logo"></i></a>
                             </div>
                         </div>
                     </article>
